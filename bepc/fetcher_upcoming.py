@@ -517,7 +517,8 @@ def _race_key(r: dict) -> tuple:
     # Prefer source_id for dedup if available
     if r.get('source_id'):
         return ('source_id', str(r['source_id']))
-    return (r.get('name', '').lower().strip(), r.get('date', ''))
+    # Collapse all whitespace, including non-breaking spaces (\xa0) from source pages.
+    return (' '.join(r.get('name', '').split()).lower(), r.get('date', ''))
 
 
 def sync_upcoming(upcoming_path: Path, dry_run: bool = False) -> None:
