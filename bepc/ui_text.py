@@ -34,6 +34,7 @@ RESULTS_COLUMNS = {
     "place":          ("Place",           "Place",    "Finish line order"),
     "racer":          ("Racer",           "Racer",    "Athlete name"),
     "craft":          ("Craft",           "Craft",    "Craft category (sub-category)"),
+    "gender":         ("Gender",          "Gender",   "Gender (most recent recorded value)"),
     "vs_projected":   ("{gold_cup} vs Par", "vs Par",  "Improvement vs personal par (+ve is best)"),
     "finish_time":    ("{gold_flag} Time",  "Finish",   "Finish time"),
     "projected_time": ("Par",  "Par",     "Personal par time (RacePar * Index)"),
@@ -171,14 +172,34 @@ RESULTS_TOOLTIPS = {
     "vs_par_slower":      "slower",
 }
 
-# Racer filter dropdown (shown above each per-course result table)
-RESULTS_FILTER = {
-    "aria_label":  "Filter racers",
-    "options": [
-        # (value, label)
-        ("all",         "All racers"),
-        ("established", "Established only"),
-    ],
+# Racer filter button groups (shown above each per-course result table, and
+# on the standings page). Three independent groups combine with AND logic:
+#   Established: fixed 2 buttons
+#   Gender: fixed 3 buttons (Male/Female are exact-match only; everything
+#     else — blank, mixed, non-binary, undisclosed — only shows under All)
+#   Craft: dynamic buttons, one per craft category actually present on the
+#     page (computed client-side from the loaded data), plus All
+RACER_FILTERS = {
+    "established": {
+        "aria_label": "Filter by established status",
+        "options": [
+            # (value, label)
+            ("established", "Established"),
+            ("all",         "All"),
+        ],
+    },
+    "gender": {
+        "aria_label": "Filter by gender",
+        "options": [
+            ("Male",   "Male"),
+            ("Female", "Female"),
+            ("all",    "All"),
+        ],
+    },
+    "craft": {
+        "aria_label": "Filter by craft",
+        # no fixed options — buttons are generated dynamically per page
+    },
 }
 
 

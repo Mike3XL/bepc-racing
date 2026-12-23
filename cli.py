@@ -1607,6 +1607,7 @@ def main():
     audit_craft_p = sub.add_parser("audit-crafts", help="List unrecognized craft values")
     audit_craft_p.add_argument("--club", default=None, help="Limit to a single club/series id (default: all clubs)")
     sub.add_parser("audit-names", help="Find and resolve racer name alias candidates")
+    sub.add_parser("audit-aliases", help="Check alias rules: no chains/loops/self-maps, aliases.json == name-decisions.json")
     audit_src_p = sub.add_parser("audit-sources", help="Detect duplicate race sources")
     audit_src_p.add_argument("--club", default=CURRENT_CLUB)
 
@@ -1644,6 +1645,12 @@ def main():
             fetch_p.print_help()
     elif args.command == "audit-crafts":
         cmd_audit_crafts(args)
+    elif args.command == "audit-aliases":
+        from bepc.alias_rules import verify_ready
+        from bepc import name_decisions
+        errors = verify_ready(DATA_DIR, name_decisions.load(DATA_DIR))
+        print("\n".join(errors) if errors else "Alias files OK: no chains, loops or self-maps; files in sync.")
+        sys.exit(1 if errors else 0)
     elif args.command == "audit-names":
         from bepc.audit_names import cmd_audit_names
         cmd_audit_names(args)

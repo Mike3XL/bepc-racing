@@ -83,6 +83,9 @@ def refine_organizer(src_club: str, year: str, base_name: str, display_url: str)
             return ("sound-rowers", platform)
         if any(k in name_lc for k in ("alderbrook", "deception pass", "peter marcus")):
             return ("salmon-bay-paddle", platform)
+        # Gorge Performance (Portland): webscorer.com/GP-events
+        if any(k in name_lc for k in ("rose city sup", "rosecitysup", "willamette sup")):
+            return ("gorge-performance", platform)
         return ("pnworca", platform)
 
     return ("unknown", platform)

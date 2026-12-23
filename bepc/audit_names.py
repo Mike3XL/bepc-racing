@@ -20,7 +20,7 @@ import jellyfish
 from nameparser import HumanName
 from nicknames import NickNamer
 
-from bepc import name_decisions
+from bepc import alias_rules, name_decisions
 
 _NAMER = NickNamer()
 
@@ -318,6 +318,14 @@ def cmd_audit_names(args):
     data_root = Path("data")
     decisions = name_decisions.load(data_root)
 
+    errors = alias_rules.verify_ready(data_root, decisions)
+    if errors:
+        print("Alias files violate the alias rules (no chains/loops/self-maps, files in sync).")
+        print("Fix with: cli.py audit-aliases\n")
+        print("\n".join(errors))
+        sys.exit(1)
+    aliases = alias_rules.load_aliases(data_root)
+
     print("Scanning race data for name candidates...")
     raw_names, multi_only = _collect_raw_names(data_root)
     print(f"  {len(raw_names)} raw names, {len(multi_only)} multi-person-only (excluded)")
@@ -338,12 +346,22 @@ def cmd_audit_names(args):
         print(f"\n{len(review)} candidates need review (q to stop and save):")
         for c in review:
             ch = _prompt(c)
-            if ch == "y":
-                decisions["aliases"][c["raw"]] = c["suggested"]
-                decisions["pending"] = [p for p in decisions["pending"]
-                                        if p["raw"] != c["raw"]]
-            elif ch == "r":
-                decisions["aliases"][c["suggested"]] = c["raw"]
+            if ch in ("y", "r"):
+                raw, canonical = ((c["raw"], c["suggested"]) if ch == "y"
+                                  else (c["suggested"], c["raw"]))
+                blocked = alias_rules.blocked_by_review(decisions, raw, canonical)
+                try:
+                    if blocked:
+                        raise alias_rules.AliasConflict(blocked)
+                    alias_rules.record_alias(aliases, decisions["aliases"], raw, canonical)
+                except alias_rules.AliasConflict as e:
+                    print(f"  NOT RECORDED: {e}")
+                    print("  Left in pending. Resolve by hand, then re-run.")
+                    if not any(p["raw"] == c["raw"] for p in decisions["pending"]):
+                        decisions["pending"].append({
+                            "raw": c["raw"], "suggested": c["suggested"],
+                            "confidence": c["confidence"], "method": c["method"]})
+                    continue
                 decisions["pending"] = [p for p in decisions["pending"]
                                         if p["raw"] != c["raw"]]
             elif ch == "n":
@@ -374,6 +392,7 @@ def cmd_audit_names(args):
                 break
 
     name_decisions.save(data_root, decisions)
+    alias_rules.save_aliases(data_root, aliases)
     total_aliases = len(decisions["aliases"])
     print(f"\nSaved. Total aliases: {total_aliases}, "
           f"uniques: {len(decisions['uniques'])}, "

@@ -43,6 +43,16 @@ Each race must appear in exactly one `data/<club>/<year>/common/*.common.json` f
   - 2025 #7: 384862
   - 2026 #7: 426134
 
+### Gorge Performance (Portland, OR)
+- **Source:** WebScorer
+- **Organizer page:** https://www.webscorer.com/GP-events (21 results, 2013-2026)
+- **Races:** Rose City SUP Classic (annual, 2013-2026) and Willamette SUP Cup (2013-2023). SUP only.
+- **Fetch:** `cli.py fetch webscorer --club pnw --year YYYY <race_ids...>`
+- **Known WebScorer IDs:**
+  - Rose City SUP Classic: 2013=9639, 2014=23675, 2015=44905, 2016=72093, 2017=103757 (no valid racers, skipped), 2018=149447, 2019=193558, 2021=253574, 2022=289845, 2023=327967, 2024=365028, 2025=407971, 2026=450736
+  - Willamette SUP Cup: 2013=8984, 2014=21516, 2015=41293, 2016=69117, 2018=137440, 2019=179156, 2022=275000, 2023=314161
+- **Notes:** Organizer id `gorge-performance` (series.yaml). Not to be confused with Gorge Canoe Club or Gorge Downwind Champs (Hood River).
+
 ### Peter Marcus Rough Water Race (Bellingham)
 - **Source:** Pacific Multisports PDF (2026), WebScorer (earlier years)
 - **Pacific Multisports IDs:** 2022=1007, 2023=1094, 2024=1190, 2025=1287, 2026=1363

@@ -7,7 +7,7 @@ from bepc.ui_text import (
     RESULTS_COLUMNS, RESULTS_COLUMN_STYLES,
     TROPHIES, TROPHY_ORDER, PLACE_MUTE_REASONS, POINTS_MUTE_REASONS, STREAK_TROPHY,
     WIN_TROPHY, TROPHY_COL_FINISH_HCAP, TROPHY_COL_NOTABLE, TROPHY_COL_OTHER,
-    RESULTS_TOOLTIPS, RESULTS_FILTER, RACER_STATS_LABELS,
+    RESULTS_TOOLTIPS, RACER_FILTERS, RACER_STATS_LABELS,
     SELECTOR_PLACEHOLDERS, SEARCH,
     HOME_PAGE, STANDINGS_PAGE,
     RACER_PAGE_COLUMNS_EXTRA, RACER_PAGE_COLUMN_ORDER,
@@ -971,6 +971,36 @@ def _loading_spinner() -> str:
     return '<div id="loading" class="text-center my-5" style="display:none"><div class="spinner-border text-secondary"></div></div>'
 
 
+def _filter_button_group(group_name: str, id_suffix: str, options: list, checked_value: str) -> str:
+    """Render a Bootstrap btn-check radio group for one filter dimension.
+
+    Each course tab on the results page gets its own independent radio group
+    (unique `name` per id_suffix, since browsers enforce mutual exclusivity
+    within a shared `name`) — multiple tab instances are kept in sync by JS
+    via the shared `data-filter-group` attribute, mirroring the existing
+    racer-filter-* select-sync pattern rather than relying on native radio
+    grouping across tabs.
+
+    group_name: filter dimension key (e.g. "established", "gender", "craft") —
+      used as the `data-filter-group` value for JS targeting.
+    id_suffix: uniquely identifies this group's page/tab instance.
+    options: [(value, label), ...]
+    checked_value: which option starts checked.
+    """
+    name = f"{group_name}-{id_suffix}"
+    parts = [f'<div class="btn-group btn-group-sm" role="group" data-filter-group="{group_name}">']
+    for val, label in options:
+        checked = " checked" if val == checked_value else ""
+        input_id = f"{name}-{val}".replace(" ", "_").replace("/", "_")
+        parts.append(
+            f'<input type="radio" class="btn-check" name="{name}" '
+            f'id="{input_id}" value="{val}"{checked}>'
+            f'<label class="btn btn-outline-secondary" for="{input_id}">{label}</label>'
+        )
+    parts.append('</div>')
+    return "".join(parts)
+
+
 def generate_standings(data: dict) -> None:
     global _current_racer_club
     for club_id in data["clubs"]:
@@ -981,12 +1011,9 @@ def generate_standings(data: dict) -> None:
 <div class="container-fluid px-2 px-sm-3">
   <h1 class="mb-3" id="standings-title">{STANDINGS_PAGE["heading"]}</h1>
   <div class="d-flex align-items-center gap-3 mb-2 flex-wrap">
-    <div class="btn-group btn-group-sm" role="group" aria-label="{STANDINGS_PAGE["filter_aria_label"]}">
-      <input type="radio" class="btn-check" name="filter" id="f-est" value="established" checked>
-      <label class="btn btn-outline-secondary" for="f-est">{STANDINGS_PAGE["filter_established"]}</label>
-      <input type="radio" class="btn-check" name="filter" id="f-all" value="all">
-      <label class="btn btn-outline-secondary" for="f-all">{STANDINGS_PAGE["filter_all"]}</label>
-    </div>
+    """ + _filter_button_group("established", "standings", RACER_FILTERS["established"]["options"], "all") + """
+    """ + _filter_button_group("gender", "standings", RACER_FILTERS["gender"]["options"], "all") + f"""
+    <div id="craft-filter-standings" class="btn-group btn-group-sm" role="group" data-filter-group="craft"></div>
     <span class="text-muted small">{STANDINGS_PAGE["sort_hint"]}</span>
   </div>
   <div id="pts-rule-banner" class="alert alert-light border small py-2 px-3 mb-2 d-none"></div>
@@ -995,6 +1022,7 @@ def generate_standings(data: dict) -> None:
       <th style="width:55px">#</th>
       <th style="min-width:180px">Racer</th>
       <th style="width:75px">Craft</th>
+      <th style="width:80px">Gender</th>
       <th style="min-width:160px;white-space:nowrap">Trophies</th>
       <th style="width:70px">Races</th>
       <th style="width:75px">Index</th>
@@ -1006,7 +1034,7 @@ def generate_standings(data: dict) -> None:
 </div>
 <style>
 #tbl-standings td:nth-child(2) {{ white-space: normal; }}
-#tbl-standings td:nth-child(4) {{ white-space: nowrap; line-height: 1; }}
+#tbl-standings td:nth-child(5) {{ white-space: nowrap; line-height: 1; }}
 </style>
 <script>
 {_racer_slugs_js()}
@@ -1026,16 +1054,39 @@ function render(year) {{
   }} else {{
     banner.classList.add('d-none');
   }}
-  const filter = document.querySelector('input[name="filter"]:checked').value;
+  const estVal = document.querySelector('[data-filter-group="established"] input:checked')?.value || 'all';
+  const genderVal = document.querySelector('[data-filter-group="gender"] input:checked')?.value || 'all';
+  const craftVal = document.querySelector('[data-filter-group="craft"] input:checked')?.value || 'all';
   const racerLink = (name, slug) => RACER_SLUGS.has(slug) ? `<a href="racer/${{slug}}.html">${{name}}</a>` : name;
-  const rows = (s.hpts || []).filter(r => filter === 'all' || r.established);
-  const row = r => `<tr><td></td><td>${{racerLink(r.name, r.name.toLowerCase().replace(/ /g,'-'))}}</td><td>${{r.craft}}</td><td>${{r.trophies||''}}</td><td>${{r.races}}</td><td>${{r.hcap}}</td><td>${{r.hpts}}</td><td>${{r.points}}</td></tr>`;
+  const allRows = s.hpts || [];
+  const rows = allRows.filter(r =>
+    (estVal === 'all' || r.established) &&
+    (genderVal === 'all' || r.gender === genderVal) &&
+    (craftVal === 'all' || r.craft === craftVal)
+  );
+  const row = r => `<tr><td></td><td>${{racerLink(r.name, r.name.toLowerCase().replace(/ /g,'-'))}}</td><td>${{r.craft}}</td><td>${{r.gender||''}}</td><td>${{r.trophies||''}}</td><td>${{r.races}}</td><td>${{r.hcap}}</td><td>${{r.hpts}}</td><td>${{r.points}}</td></tr>`;
   document.getElementById('body-standings').innerHTML = rows.map(row).join('');
   document.getElementById('standings-title').textContent = `Standings: ${{SERIES_NAME}}, ${{year}}`;
   document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => bootstrap.Tooltip.getOrCreateInstance(el));
 
+  // Craft filter buttons — dynamic, one per distinct craft value present in
+  // this season's full racer list (before filtering), plus All.
+  const craftContainer = document.getElementById('craft-filter-standings');
+  if (craftContainer) {{
+    const crafts = [...new Set(allRows.map(r => r.craft).filter(Boolean))].sort();
+    let html = '';
+    [...crafts, 'All'].forEach(val => {{
+      const isAll = val === 'All';
+      const id = `craft-standings-${{isAll ? 'all' : val}}`.replace(/[^a-zA-Z0-9_-]/g, '_');
+      const checked = (isAll && craftVal === 'all') || (!isAll && craftVal === val) ? ' checked' : '';
+      html += `<input type="radio" class="btn-check" name="craft-standings" id="${{id}}" value="${{isAll ? 'all' : val}}"${{checked}}>`
+            + `<label class="btn btn-outline-secondary" for="${{id}}">${{val}}</label>`;
+    }});
+    craftContainer.innerHTML = html;
+  }}
+
   const dt = $('#tbl-standings').DataTable({{
-    order: [[6, 'desc']],
+    order: [[7, 'desc']],
     pageLength: 100,
     responsive: true,
     autoWidth: false,
@@ -1061,8 +1112,11 @@ window.addEventListener('DOMContentLoaded', () => {{
       if (SEASONS[y]) {{ if (sel) sel.value = y; render(y); }}
     }});
     if (sel) sel.addEventListener('change', e => render(e.target.value));
-    document.querySelectorAll('input[name="filter"]').forEach(el => {{
-      el.addEventListener('change', () => render(_currentYear));
+    // Delegated listener — covers established/gender (static) and craft
+    // (rebuilt dynamically inside render() once data loads) without needing
+    // to re-bind after each craft-button rebuild.
+    document.addEventListener('change', e => {{
+      if (e.target.matches('[data-filter-group] input[type="radio"]')) render(_currentYear);
     }});
   }});
 }});
@@ -1135,9 +1189,10 @@ function podiumForCourse(course) {
 
 function tableHtml(id_suffix) {
   return `
-  <div class="d-flex align-items-center gap-2 mb-2">
-    <select id="racer-filter-${id_suffix}" class="form-select form-select-sm ms-auto" style="width:auto" aria-label=\"""" + RESULTS_FILTER["aria_label"] + """\">
-""" + "".join(f'      <option value="{val}">{label}</option>\n' for val, label in RESULTS_FILTER["options"]) + """    </select>
+  <div class="d-flex align-items-center gap-2 mb-2 flex-wrap">
+    """ + _filter_button_group("established", "${id_suffix}", RACER_FILTERS["established"]["options"], "all") + """
+    """ + _filter_button_group("gender", "${id_suffix}", RACER_FILTERS["gender"]["options"], "all") + """
+    <div id="craft-filter-${id_suffix}" class="btn-group btn-group-sm" role="group" data-filter-group="craft"></div>
   </div>
   <table id="tbl-results-${id_suffix}" class="table table-sm table-striped">
     """ + _render_thead() + """
@@ -1217,9 +1272,12 @@ function rows(results, placeField) {
       ? '<span data-bs-toggle="tooltip" data-bs-title=\"""" + RESULTS_TOOLTIPS["race_par"] + """\" style="background:#E3F2FD;border:1px solid #1565C0;border-radius:3px;padding:2px 4px;font-weight:bold;color:#1565C0">' + fmtTime(parSec) + '</span>'
       : parDisplay;
     const trophyHtml = trophyCellHtml(r.trophies, r.win_beats, maxFinishHcap, maxNotable);
-    return `<tr data-fresh="${isFresh}"><td class="trophy-cell">${trophyHtml}</td>
+    const craftDisplay = display_craft_ui(r.craft_category);
+    const genderVal = (r.gender === 'Male' || r.gender === 'Female') ? r.gender : '';
+    return `<tr data-fresh="${isFresh}" data-gender="${genderVal}" data-craft="${craftDisplay}"><td class="trophy-cell">${trophyHtml}</td>
     <td data-order="${placeCellVal}">${placeCellHtml}</td><td>${racerLink(r.canonical_name)}</td>
     ${craft_cell(r.craft_category, r.craft_specific)}
+    <td>${r.gender || ''}</td>
     ${pctHtml}
     <td data-order="${r.time_seconds}">${isHcap ? fmtTime(r.time_seconds) : '<strong>' + fmtTime(r.time_seconds) + '</strong>'}</td>
     <td data-order="${predSort}">${predCell}</td>
@@ -1358,17 +1416,17 @@ document.addEventListener('DOMContentLoaded', () => {{
   const _dts = {{}};
   COURSES.forEach((course, i) => {{
     document.getElementById(`body-results-${{i}}`).innerHTML = rows(course.handicap, 'original_place');
-    // Disable sorting on Trophies (0), Racer (2), Craft (3). Default sort by
-    // Finish Time (5) ascending. Column indices: 0=trophies, 1=place,
-    // 2=racer, 3=craft, 4=vs_projected, 5=finish_time, 6=projected_time(Par)...
-    // — shifted by one from the old two-<td> Major/Minor trophy layout.
+    // Disable sorting on Trophies (0), Racer (2), Craft (3), Gender (4).
+    // Default sort by Finish Time (6) ascending. Column indices: 0=trophies,
+    // 1=place, 2=racer, 3=craft, 4=gender, 5=vs_projected, 6=finish_time,
+    // 7=projected_time(Par)... — shifted by one after adding the Gender column.
     _dts[i] = $(`#tbl-results-${{i}}`).DataTable({{
-      order: [[5, 'asc']],
+      order: [[6, 'asc']],
       paging: false,
       searching: false,
       info: false,
       autoWidth: false,
-      columnDefs: [{{ orderable: false, targets: [0, 2, 3] }}],
+      columnDefs: [{{ orderable: false, targets: [0, 2, 3, 4] }}],
     }});
   }});
   document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => bootstrap.Tooltip.getOrCreateInstance(el));
@@ -1380,20 +1438,52 @@ document.addEventListener('DOMContentLoaded', () => {{
       btn.addEventListener('shown.bs.tab', () => setDistance(course.label));
     }}
   }});
-  // Racer filter
+  // Craft filter buttons — dynamic per course, one per distinct craft value
+  // actually present in that course's results, plus All (checked by default).
+  COURSES.forEach((course, i) => {{
+    const container = document.getElementById(`craft-filter-${{i}}`);
+    if (!container) return;
+    const crafts = [...new Set(course.handicap.map(r => display_craft_ui(r.craft_category)).filter(Boolean))].sort();
+    const name = `craft-${{i}}`;
+    let html = '';
+    [...crafts, 'All'].forEach(val => {{
+      const isAll = val === 'All';
+      const id = `${{name}}-${{isAll ? 'all' : val}}`.replace(/[^a-zA-Z0-9_-]/g, '_');
+      const checked = isAll ? ' checked' : '';
+      html += `<input type="radio" class="btn-check" name="${{name}}" id="${{id}}" value="${{isAll ? 'all' : val}}"${{checked}}>`
+            + `<label class="btn btn-outline-secondary" for="${{id}}">${{val}}</label>`;
+    }});
+    container.innerHTML = html;
+  }});
+  // Racer filters — three independent groups (established/gender/craft) per
+  // course tab, synced across tabs via data-filter-group, combined with AND
+  // logic on row visibility. Mirrors the old single racer-filter-* select
+  // but generalized to multiple dimensions.
   function applyFilter() {{
-    // Collect filter value from each per-course selector (they're synced)
-    const filters = document.querySelectorAll('[id^="racer-filter-"]');
-    if (!filters.length) return;
-    const f = filters[0].value;
-    filters.forEach(sel => {{ sel.value = f; }});
+    ['established', 'gender', 'craft'].forEach(group => {{
+      const groups = document.querySelectorAll(`[data-filter-group="${{group}}"]`);
+      if (!groups.length) return;
+      const checked = groups[0].querySelector('input:checked');
+      const val = checked ? checked.value : 'all';
+      groups.forEach(g => {{
+        const target = g.querySelector(`input[value="${{val}}"]`);
+        if (target) target.checked = true;
+      }});
+    }});
     document.querySelectorAll('#course-content tr[data-fresh]').forEach(function(tr) {{
-      var show = f === 'all'
-        || (f === 'established' && tr.dataset.fresh === 'false');
-      tr.style.display = show ? '' : 'none';
+      const courseTable = tr.closest('table');
+      const idx = courseTable ? courseTable.id.replace('tbl-results-', '') : null;
+      const estVal = document.querySelector(`#course-${{idx}} [data-filter-group="established"] input:checked`)?.value || 'all';
+      const genderVal = document.querySelector(`#course-${{idx}} [data-filter-group="gender"] input:checked`)?.value || 'all';
+      const craftVal = document.querySelector(`#course-${{idx}} [data-filter-group="craft"] input:checked`)?.value || 'all';
+      const showEst = estVal === 'all' || (estVal === 'established' && tr.dataset.fresh === 'false');
+      const showGender = genderVal === 'all' || tr.dataset.gender === genderVal;
+      const showCraft = craftVal === 'all' || tr.dataset.craft === craftVal;
+      tr.style.display = (showEst && showGender && showCraft) ? '' : 'none';
     }});
   }}
-  document.querySelectorAll('[id^="racer-filter-"]').forEach(sel => sel.addEventListener('change', applyFilter));
+  document.querySelectorAll('[data-filter-group] input[type="radio"]').forEach(el => el.addEventListener('change', applyFilter));
+  applyFilter();
 }});
 </script>""" + _foot()
             (results_dir / f"{slug_name}.html").write_text(html)
