@@ -1,0 +1,176 @@
+{
+  "RaceInfo": {
+    "RaceId": 440848,
+    "Name": "Urban Surf Summer Race 2026 6/8",
+    "DisplayURL": "https://www.webscorer.com/race?raceid=440848",
+    "Date": "Jul 15, 2026",
+    "Sport": "Paddling - SUP",
+    "StartTime": "Wednesday, July 15, 2026 7:08 PM (GMT-7)",
+    "Country": "United States",
+    "City": "Seattle",
+    "StateOrProvince": "WA",
+    "Latitude": 47.64717247439162,
+    "Longitude": -122.3337721824646,
+    "StartType": "Mass",
+    "CompletionState": "Final results",
+    "ResultsOrder": "Fastest time",
+    "TimedOn": "iPhone",
+    "TimedWith": "Webscorer PRO 7.9",
+    "Visibility": "Public",
+    "UpdatedFrom": "App",
+    "UpdatedTime": "Wednesday, July 22, 2026 6:41 PM (GMT-7)",
+    "ImageUrl": "https://s.ws-images.com/images/stocksmall/sup-64x48.jpg"
+  },
+  "Results": [
+    {
+      "Grouping": {
+        "AllRacers": true
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "Ivan Storck",
+          "FirstName": "Ivan",
+          "LastName": "Storck",
+          "Time": "16:56.0",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "9.69%",
+          "PercentMedian": "6.17%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "2",
+          "Name": "Spencer Lazzar",
+          "FirstName": null,
+          "LastName": null,
+          "Time": "17:15.3",
+          "Difference": "+0:19.3",
+          "PercentBack": "+1.90%",
+          "PercentWinning": "98.14%",
+          "PercentAverage": "7.97%",
+          "PercentMedian": "4.39%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "3",
+          "Name": "Tyler Peterson",
+          "FirstName": null,
+          "LastName": null,
+          "Time": "17:48.1",
+          "Difference": "+0:52.1",
+          "PercentBack": "+5.13%",
+          "PercentWinning": "95.12%",
+          "PercentAverage": "5.05%",
+          "PercentMedian": "1.36%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "4",
+          "Name": "Chris Grieve",
+          "FirstName": "Chris",
+          "LastName": "Grieve",
+          "Time": "17:51.6",
+          "Difference": "+0:55.6",
+          "PercentBack": "+5.47%",
+          "PercentWinning": "94.81%",
+          "PercentAverage": "4.74%",
+          "PercentMedian": "1.03%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "5",
+          "Name": "Alexander Vaughan",
+          "FirstName": "Alexander",
+          "LastName": "Vaughan",
+          "Time": "18:00.3",
+          "Difference": "+1:04.3",
+          "PercentBack": "+6.33%",
+          "PercentWinning": "94.05%",
+          "PercentAverage": "3.97%",
+          "PercentMedian": "0.23%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "6",
+          "Name": "Dave Reid",
+          "FirstName": null,
+          "LastName": null,
+          "Time": "18:02.8",
+          "Difference": "+1:06.8",
+          "PercentBack": "+6.57%",
+          "PercentWinning": "93.83%",
+          "PercentAverage": "3.75%",
+          "PercentMedian": "0.00%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "7",
+          "Name": "Josh Proctor",
+          "FirstName": null,
+          "LastName": null,
+          "Time": "18:36.3",
+          "Difference": "+1:40.3",
+          "PercentBack": "+9.87%",
+          "PercentWinning": "91.01%",
+          "PercentAverage": "0.77%",
+          "PercentMedian": "-3.09%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "8",
+          "Name": "Fletch Newland",
+          "FirstName": null,
+          "LastName": null,
+          "Time": "19:50.3",
+          "Difference": "+2:54.3",
+          "PercentBack": "+17.16%",
+          "PercentWinning": "85.36%",
+          "PercentAverage": "-5.81%",
+          "PercentMedian": "-9.93%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "9",
+          "Name": "Ian McKerlich",
+          "FirstName": null,
+          "LastName": null,
+          "Time": "19:58.2",
+          "Difference": "+3:02.2",
+          "PercentBack": "+17.93%",
+          "PercentWinning": "84.79%",
+          "PercentAverage": "-6.51%",
+          "PercentMedian": "-10.66%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "10",
+          "Name": "Lindi Mondavi",
+          "FirstName": null,
+          "LastName": null,
+          "Time": "20:54.3",
+          "Difference": "+3:58.3",
+          "PercentBack": "+23.45%",
+          "PercentWinning": "81.00%",
+          "PercentAverage": "-11.50%",
+          "PercentMedian": "-15.84%",
+          "StartTime": "19:08:05.6"
+        },
+        {
+          "Place": "11",
+          "Name": "Nick Gasca",
+          "FirstName": null,
+          "LastName": null,
+          "Time": "21:01.4",
+          "Difference": "+4:05.4",
+          "PercentBack": "+24.15%",
+          "PercentWinning": "80.55%",
+          "PercentAverage": "-12.13%",
+          "PercentMedian": "-16.49%",
+          "StartTime": "19:08:05.6"
+        }
+      ]
+    }
+  ]
+}

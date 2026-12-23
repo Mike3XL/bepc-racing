@@ -486,9 +486,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Fairhaven Trailer Launch, Bellingham, WA
-  timing:
-  - 'Meeting: 9:00 AM'
-  - 'Start: 10 AM'
   organizer: sound-rowers
 - name: Squaxin Island
   date: '2027-04-03'
@@ -500,8 +497,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Boston Harbor Marina, Olympia, WA
-  timing:
-  - 'Start: 11 AM'
   organizer: sound-rowers
 - name: Paddlers Cup
   date: '2027-04-24'
@@ -525,9 +520,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Bloedel Donovan Park, Bellingham, WA
-  timing:
-  - 'Meeting: 8:45 AM'
-  - 'Start: 10 AM'
   organizer: sound-rowers
 - name: Commencement Bay
   date: '2027-05-22'
@@ -539,9 +531,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Ruston Way, Lobster Shop park pier, Tacoma, WA
-  timing:
-  - 'Meeting: 9:15 AM'
-  - 'Start: 10 AM'
   organizer: sound-rowers
 - name: Seventy48
   date: '2027-05-28'
@@ -565,8 +554,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Wenatchee, WA
-  timing:
-  - 'Meeting: 9:15 AM'
   organizer: sound-rowers
 - name: Nch'i-Wanna Challenge
   date: '2027-06-20'
@@ -589,9 +576,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Fort Worden, Port Townsend, WA
-  timing:
-  - 'Meeting: 9:15 AM'
-  - 'Start: 10 AM'
   organizer: sound-rowers
 - name: da Grind
   date: '2027-07-31'
@@ -614,8 +598,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Brady's Oysters, Elk River estuary, Aberdeen, WA
-  timing:
-  - 'Start: 12 PM'
   organizer: sound-rowers
 - name: Round Shaw Row
   date: '2027-08-07'
@@ -627,8 +609,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Indian Cove, Shaw Island, WA
-  timing:
-  - 'Start: 10 AM'
   organizer: sound-rowers
 - name: Bainbridge Island Marathon
   date: '2027-09-11'
@@ -640,9 +620,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Fay Bainbridge Park, Bainbridge Island, WA
-  timing:
-  - 'Half marathon: 11 AM'
-  - 'Marathon: 10 AM (optional 9 AM start)'
   organizer: sound-rowers
 - name: Narrows Challenge
   date: '2027-09-18'
@@ -665,9 +642,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Lutherwood Camp, Lake Samish, Bellingham, WA
-  timing:
-  - 'Meeting: 9:15 AM'
-  - 'Start: 10 AM'
   organizer: sound-rowers
 - name: Mercer Island Sausage Pull
   date: '2027-10-09'
@@ -679,10 +653,6 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Mount Baker Park Beach, Lake Washington, Seattle, WA
-  timing:
-  - 'Meeting: 8:30 AM'
-  - 'Long course: 9 AM early start or 9:30 AM'
-  - 'Short course: 10:30 AM'
   organizer: sound-rowers
 - name: Port Angeles Coastal Endurance Regatta
   date: '2027-10-24'
@@ -694,7 +664,4 @@ upcoming:
   - label: Series
     url: https://www.soundrowers.org/race-schedule/
   location: Hollywood Beach, Port Angeles, WA
-  timing:
-  - 'Meeting: 9:15 AM'
-  - 'Start: 10 AM'
   organizer: sound-rowers

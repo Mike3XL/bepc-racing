@@ -1,0 +1,35 @@
+{
+  "raceInfo": {
+    "raceId": 455647,
+    "distance": "C3",
+    "name": "2026 Duck Island Race #8 \u2014 C3",
+    "displayURL": "https://www.webscorer.com/race?raceid=455647",
+    "date": "Aug 28, 2026",
+    "sport": "Paddling",
+    "startTime": "Friday, August 28, 2026 6:30 PM (GMT-7)",
+    "country": "United States",
+    "city": "Seattle",
+    "pointsWeight": 0.034483
+  },
+  "racerResults": [
+    {
+      "originalPlace": 1,
+      "canonicalName": "C3 Nora T, Jane L, Sebastian K",
+      "craftCategory": "Open",
+      "gender": "Female/Male",
+      "handicap": 1.0,
+      "timeSeconds": 712.5,
+      "timeVersusPar": 0.0,
+      "adjustedTimeSeconds": 712.5,
+      "adjustedTimeVersusPar": 0.0,
+      "adjustedPlace": 0,
+      "handicapPost": 1.0,
+      "numRaces": 0,
+      "handicapSequence": null,
+      "handicapPointsSequence": null,
+      "handicapStdDev": 0.0,
+      "absoluteImprovement": 0.0,
+      "parRacer": false
+    }
+  ]
+}

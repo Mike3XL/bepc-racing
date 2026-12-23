@@ -1,0 +1,984 @@
+{
+  "RaceInfo": {
+    "RaceId": 455647,
+    "Name": "2026 Duck Island Race #8",
+    "DisplayURL": "https://www.webscorer.com/race?raceid=455647",
+    "Date": "Aug 28, 2026",
+    "Sport": "Paddling",
+    "StartTime": "Friday, August 28, 2026 6:30 PM (GMT-7)",
+    "OrganizerName": "Seattle Canoe and Kayak Club",
+    "OrganizerUrl": "http://www.seattlecanoekayak.club",
+    "Country": "United States",
+    "City": "Seattle",
+    "StateOrProvince": "WA",
+    "Latitude": 47.67384023164026,
+    "Longitude": -122.3412362752154,
+    "StartType": "Mass",
+    "CompletionState": "Final results",
+    "ResultsOrder": "Fastest time",
+    "TimedOn": "iPad",
+    "TimedWith": "Webscorer PRO",
+    "Visibility": "Public",
+    "UpdatedFrom": "File upload",
+    "UpdatedTime": "Wednesday, November 18, 2026 2:13 PM (GMT-7)",
+    "ImageUrl": "https://s.ws-images.com/uploadedimages/large/455647_8df45b89ef236d7.jpg"
+  },
+  "Results": [
+    {
+      "Grouping": {
+        "Distance": "C1",
+        "Overall": true
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "Mark Parrish",
+          "TeamName": "canoe",
+          "Distance": "C1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "9:13.2",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "0.00%",
+          "PercentMedian": "0.00%"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "C3",
+        "Overall": true
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "C3 Nora T, Jane L, Sebastian K",
+          "TeamName": null,
+          "Distance": "C3",
+          "Category": "Open",
+          "Gender": "Female/Male",
+          "Time": "11:52.5",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "0.00%",
+          "PercentMedian": "0.00%"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "K1",
+        "Overall": true
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "Soren Ogle",
+          "TeamName": null,
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "6:44.3",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "41.61%",
+          "PercentMedian": "39.98%"
+        },
+        {
+          "Place": "2",
+          "Name": "Kevin Lentini",
+          "TeamName": "red tip V11 surfski",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "8:14.7",
+          "Difference": "+1:30.4",
+          "PercentBack": "+22.36%",
+          "PercentWinning": "81.73%",
+          "PercentAverage": "28.55%",
+          "PercentMedian": "26.56%"
+        },
+        {
+          "Place": "3",
+          "Name": "Ethan Chin",
+          "TeamName": "Nelo Quartto",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "8:33.5",
+          "Difference": "+1:49.2",
+          "PercentBack": "+27.01%",
+          "PercentWinning": "78.73%",
+          "PercentAverage": "25.84%",
+          "PercentMedian": "23.77%"
+        },
+        {
+          "Place": "4",
+          "Name": "Torsten Bennett",
+          "TeamName": "green boat",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "8:56.7",
+          "Difference": "+2:12.4",
+          "PercentBack": "+32.75%",
+          "PercentWinning": "75.33%",
+          "PercentAverage": "22.49%",
+          "PercentMedian": "20.32%"
+        },
+        {
+          "Place": "5",
+          "Name": "Luis Buen Abad",
+          "TeamName": "orange Liangjin",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "9:06.4",
+          "Difference": "+2:22.1",
+          "PercentBack": "+35.15%",
+          "PercentWinning": "73.99%",
+          "PercentAverage": "21.09%",
+          "PercentMedian": "18.88%"
+        },
+        {
+          "Place": "6",
+          "Name": "Cooper Riley",
+          "TeamName": "Purple Nelo Vanquish",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "9:15.0",
+          "Difference": "+2:30.7",
+          "PercentBack": "+37.27%",
+          "PercentWinning": "72.85%",
+          "PercentAverage": "19.85%",
+          "PercentMedian": "17.61%"
+        },
+        {
+          "Place": "7",
+          "Name": "Steve Small",
+          "TeamName": "white Nelo",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "9:33.2",
+          "Difference": "+2:48.9",
+          "PercentBack": "+41.78%",
+          "PercentWinning": "70.53%",
+          "PercentAverage": "17.22%",
+          "PercentMedian": "14.90%"
+        },
+        {
+          "Place": "8",
+          "Name": "Andy Kim",
+          "TeamName": "V10",
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Male",
+          "Time": "10:21.5",
+          "Difference": "+3:37.2",
+          "PercentBack": "+53.72%",
+          "PercentWinning": "65.05%",
+          "PercentAverage": "10.24%",
+          "PercentMedian": "7.73%"
+        },
+        {
+          "Place": "9",
+          "Name": "Kendal Swinski",
+          "TeamName": "V8 pro",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "10:24.9",
+          "Difference": "+3:40.6",
+          "PercentBack": "+54.56%",
+          "PercentWinning": "64.70%",
+          "PercentAverage": "9.75%",
+          "PercentMedian": "7.23%"
+        },
+        {
+          "Place": "10",
+          "Name": "Jared Ogle",
+          "TeamName": "V10 surfski",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "10:50.0",
+          "Difference": "+4:05.7",
+          "PercentBack": "+60.77%",
+          "PercentWinning": "62.20%",
+          "PercentAverage": "6.12%",
+          "PercentMedian": "3.50%"
+        },
+        {
+          "Place": "11",
+          "Name": "Fredrik Johansson",
+          "TeamName": "Epic K1 Sport",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "10:56.8",
+          "Difference": "+4:12.5",
+          "PercentBack": "+62.45%",
+          "PercentWinning": "61.56%",
+          "PercentAverage": "5.14%",
+          "PercentMedian": "2.49%"
+        },
+        {
+          "Place": "12",
+          "Name": "Justine Barton",
+          "TeamName": "V9",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "11:13.6",
+          "Difference": "+4:29.3",
+          "PercentBack": "+66.61%",
+          "PercentWinning": "60.02%",
+          "PercentAverage": "2.72%",
+          "PercentMedian": "0.00%"
+        },
+        {
+          "Place": "13",
+          "Name": "Lenna",
+          "TeamName": "Blue own boat",
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Female",
+          "Time": "11:57.4",
+          "Difference": "+5:13.1",
+          "PercentBack": "+77.44%",
+          "PercentWinning": "56.36%",
+          "PercentAverage": "-3.61%",
+          "PercentMedian": "-6.50%"
+        },
+        {
+          "Place": "14",
+          "Name": "Annett McPherson",
+          "TeamName": "V10",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "12:06.1",
+          "Difference": "+5:21.8",
+          "PercentBack": "+79.59%",
+          "PercentWinning": "55.68%",
+          "PercentAverage": "-4.87%",
+          "PercentMedian": "-7.79%"
+        },
+        {
+          "Place": "15",
+          "Name": "Karla Ogle",
+          "TeamName": "Viper 55",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "12:34.3",
+          "Difference": "+5:50.0",
+          "PercentBack": "+86.57%",
+          "PercentWinning": "53.60%",
+          "PercentAverage": "-8.94%",
+          "PercentMedian": "-11.98%"
+        },
+        {
+          "Place": "16",
+          "Name": "Lachlan Liddell",
+          "TeamName": "green Tornado",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "12:49.8",
+          "Difference": "+6:05.5",
+          "PercentBack": "+90.40%",
+          "PercentWinning": "52.52%",
+          "PercentAverage": "-11.18%",
+          "PercentMedian": "-14.28%"
+        },
+        {
+          "Place": "17",
+          "Name": "Paul Torre",
+          "TeamName": "Viper 55",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "13:01.9",
+          "Difference": "+6:17.6",
+          "PercentBack": "+93.40%",
+          "PercentWinning": "51.71%",
+          "PercentAverage": "-12.92%",
+          "PercentMedian": "-16.08%"
+        },
+        {
+          "Place": "18",
+          "Name": "Sue Spaulding",
+          "TeamName": "yellow Tornado",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "13:21.3",
+          "Difference": "+6:37.0",
+          "PercentBack": "+98.19%",
+          "PercentWinning": "50.46%",
+          "PercentAverage": "-15.73%",
+          "PercentMedian": "-18.96%"
+        },
+        {
+          "Place": "19",
+          "Name": "Melat Peterson",
+          "TeamName": null,
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Female",
+          "Time": "13:57.7",
+          "Difference": "+7:13.4",
+          "PercentBack": "+107.20%",
+          "PercentWinning": "48.26%",
+          "PercentAverage": "-20.98%",
+          "PercentMedian": "-24.36%"
+        },
+        {
+          "Place": "20",
+          "Name": "Eric Martin",
+          "TeamName": "V8",
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Male",
+          "Time": "14:20.9",
+          "Difference": "+7:36.6",
+          "PercentBack": "+112.94%",
+          "PercentWinning": "46.96%",
+          "PercentAverage": "-24.33%",
+          "PercentMedian": "-27.81%"
+        },
+        {
+          "Place": "21",
+          "Name": "Lisa Torre",
+          "TeamName": "Surfski",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "14:33.6",
+          "Difference": "+7:49.3",
+          "PercentBack": "+116.08%",
+          "PercentWinning": "46.28%",
+          "PercentAverage": "-26.17%",
+          "PercentMedian": "-29.69%"
+        },
+        {
+          "Place": "22",
+          "Name": "Liz Graf-Brennan",
+          "TeamName": "TK1",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "15:27.2",
+          "Difference": "+8:42.9",
+          "PercentBack": "+129.33%",
+          "PercentWinning": "43.60%",
+          "PercentAverage": "-33.91%",
+          "PercentMedian": "-37.65%"
+        },
+        {
+          "Place": "23",
+          "Name": "Avery Riley",
+          "TeamName": "V7 surfski",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Female",
+          "Time": "17:04.6",
+          "Difference": "+10:20.3",
+          "PercentBack": "+153.43%",
+          "PercentWinning": "39.46%",
+          "PercentAverage": "-47.98%",
+          "PercentMedian": "-52.11%"
+        },
+        {
+          "Place": "-",
+          "Name": "Greg Johnson",
+          "TeamName": "V7",
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Male",
+          "Time": "DNF",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "-",
+          "PercentAverage": "-",
+          "PercentMedian": "-"
+        },
+        {
+          "Place": "-",
+          "Name": "Philip Murphy",
+          "TeamName": "white TK1",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "DNS",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "-",
+          "PercentAverage": "-",
+          "PercentMedian": "-"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "K2",
+        "Overall": true
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "K2 Cooper Beitlers & Girts Beitlers",
+          "TeamName": "Nelo Cinco K2",
+          "Distance": "K2",
+          "Category": "Open",
+          "Gender": "Male",
+          "Time": "6:45.0",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "33.48%",
+          "PercentMedian": "25.59%"
+        },
+        {
+          "Place": "2",
+          "Name": "K2 Paul Elrif & Mike Liddell",
+          "TeamName": "green + white K2 surfski",
+          "Distance": "K2",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "8:18.2",
+          "Difference": "+1:33.2",
+          "PercentBack": "+23.01%",
+          "PercentWinning": "81.29%",
+          "PercentAverage": "18.17%",
+          "PercentMedian": "8.47%"
+        },
+        {
+          "Place": "3",
+          "Name": "K2 Becky Bronstein & Breona Gutschmidt",
+          "TeamName": "Zastera K2",
+          "Distance": "K2",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "9:50.4",
+          "Difference": "+3:05.4",
+          "PercentBack": "+45.78%",
+          "PercentWinning": "68.60%",
+          "PercentAverage": "3.02%",
+          "PercentMedian": "-8.47%"
+        },
+        {
+          "Place": "4",
+          "Name": "K2 Dave Riley & Julie Riley",
+          "TeamName": "Clifford K2",
+          "Distance": "K2",
+          "Category": "Open",
+          "Gender": "Female/Male",
+          "Time": "15:41.6",
+          "Difference": "+8:56.6",
+          "PercentBack": "+132.49%",
+          "PercentWinning": "43.01%",
+          "PercentAverage": "-54.66%",
+          "PercentMedian": "-72.99%"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "C1",
+        "Category": "Master 40+"
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "Mark Parrish",
+          "TeamName": "canoe",
+          "Distance": "C1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "9:13.2",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "0.00%",
+          "PercentMedian": "0.00%"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "C3",
+        "Category": "Open"
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "C3 Nora T, Jane L, Sebastian K",
+          "TeamName": null,
+          "Distance": "C3",
+          "Category": "Open",
+          "Gender": "Female/Male",
+          "Time": "11:52.5",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "0.00%",
+          "PercentMedian": "0.00%"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "K1",
+        "Category": "Junior"
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "Soren Ogle",
+          "TeamName": null,
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "6:44.3",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "34.16%",
+          "PercentMedian": "24.67%"
+        },
+        {
+          "Place": "2",
+          "Name": "Kevin Lentini",
+          "TeamName": "red tip V11 surfski",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "8:14.7",
+          "Difference": "+1:30.4",
+          "PercentBack": "+22.36%",
+          "PercentWinning": "81.73%",
+          "PercentAverage": "19.44%",
+          "PercentMedian": "7.83%"
+        },
+        {
+          "Place": "3",
+          "Name": "Ethan Chin",
+          "TeamName": "Nelo Quartto",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "8:33.5",
+          "Difference": "+1:49.2",
+          "PercentBack": "+27.01%",
+          "PercentWinning": "78.73%",
+          "PercentAverage": "16.38%",
+          "PercentMedian": "4.32%"
+        },
+        {
+          "Place": "4",
+          "Name": "Torsten Bennett",
+          "TeamName": "green boat",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "8:56.7",
+          "Difference": "+2:12.4",
+          "PercentBack": "+32.75%",
+          "PercentWinning": "75.33%",
+          "PercentAverage": "12.60%",
+          "PercentMedian": "0.00%"
+        },
+        {
+          "Place": "5",
+          "Name": "Cooper Riley",
+          "TeamName": "Purple Nelo Vanquish",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "9:15.0",
+          "Difference": "+2:30.7",
+          "PercentBack": "+37.27%",
+          "PercentWinning": "72.85%",
+          "PercentAverage": "9.62%",
+          "PercentMedian": "-3.41%"
+        },
+        {
+          "Place": "6",
+          "Name": "Lachlan Liddell",
+          "TeamName": "green Tornado",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Male",
+          "Time": "12:49.8",
+          "Difference": "+6:05.5",
+          "PercentBack": "+90.40%",
+          "PercentWinning": "52.52%",
+          "PercentAverage": "-25.36%",
+          "PercentMedian": "-43.43%"
+        },
+        {
+          "Place": "7",
+          "Name": "Avery Riley",
+          "TeamName": "V7 surfski",
+          "Distance": "K1",
+          "Category": "Junior",
+          "Gender": "Female",
+          "Time": "17:04.6",
+          "Difference": "+10:20.3",
+          "PercentBack": "+153.43%",
+          "PercentWinning": "39.46%",
+          "PercentAverage": "-66.85%",
+          "PercentMedian": "-90.91%"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "K1",
+        "Category": "Master 40+"
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "Luis Buen Abad",
+          "TeamName": "orange Liangjin",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "9:06.4",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "23.66%",
+          "PercentMedian": "21.93%"
+        },
+        {
+          "Place": "2",
+          "Name": "Steve Small",
+          "TeamName": "white Nelo",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "9:33.2",
+          "Difference": "+0:26.8",
+          "PercentBack": "+4.90%",
+          "PercentWinning": "95.32%",
+          "PercentAverage": "19.92%",
+          "PercentMedian": "18.10%"
+        },
+        {
+          "Place": "3",
+          "Name": "Kendal Swinski",
+          "TeamName": "V8 pro",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "10:24.9",
+          "Difference": "+1:18.5",
+          "PercentBack": "+14.37%",
+          "PercentWinning": "87.44%",
+          "PercentAverage": "12.70%",
+          "PercentMedian": "10.71%"
+        },
+        {
+          "Place": "4",
+          "Name": "Jared Ogle",
+          "TeamName": "V10 surfski",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "10:50.0",
+          "Difference": "+1:43.6",
+          "PercentBack": "+18.96%",
+          "PercentWinning": "84.06%",
+          "PercentAverage": "9.19%",
+          "PercentMedian": "7.12%"
+        },
+        {
+          "Place": "5",
+          "Name": "Fredrik Johansson",
+          "TeamName": "Epic K1 Sport",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "10:56.8",
+          "Difference": "+1:50.4",
+          "PercentBack": "+20.20%",
+          "PercentWinning": "83.19%",
+          "PercentAverage": "8.24%",
+          "PercentMedian": "6.15%"
+        },
+        {
+          "Place": "6",
+          "Name": "Justine Barton",
+          "TeamName": "V9",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "11:13.6",
+          "Difference": "+2:07.2",
+          "PercentBack": "+23.28%",
+          "PercentWinning": "81.12%",
+          "PercentAverage": "5.89%",
+          "PercentMedian": "3.75%"
+        },
+        {
+          "Place": "7",
+          "Name": "Annett McPherson",
+          "TeamName": "V10",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "12:06.1",
+          "Difference": "+2:59.7",
+          "PercentBack": "+32.89%",
+          "PercentWinning": "75.25%",
+          "PercentAverage": "-1.44%",
+          "PercentMedian": "-3.75%"
+        },
+        {
+          "Place": "8",
+          "Name": "Karla Ogle",
+          "TeamName": "Viper 55",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "12:34.3",
+          "Difference": "+3:27.9",
+          "PercentBack": "+38.05%",
+          "PercentWinning": "72.44%",
+          "PercentAverage": "-5.38%",
+          "PercentMedian": "-7.78%"
+        },
+        {
+          "Place": "9",
+          "Name": "Paul Torre",
+          "TeamName": "Viper 55",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "13:01.9",
+          "Difference": "+3:55.5",
+          "PercentBack": "+43.10%",
+          "PercentWinning": "69.88%",
+          "PercentAverage": "-9.24%",
+          "PercentMedian": "-11.72%"
+        },
+        {
+          "Place": "10",
+          "Name": "Sue Spaulding",
+          "TeamName": "yellow Tornado",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "13:21.3",
+          "Difference": "+4:14.9",
+          "PercentBack": "+46.65%",
+          "PercentWinning": "68.19%",
+          "PercentAverage": "-11.95%",
+          "PercentMedian": "-14.50%"
+        },
+        {
+          "Place": "11",
+          "Name": "Lisa Torre",
+          "TeamName": "Surfski",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "14:33.6",
+          "Difference": "+5:27.2",
+          "PercentBack": "+59.88%",
+          "PercentWinning": "62.55%",
+          "PercentAverage": "-22.05%",
+          "PercentMedian": "-24.83%"
+        },
+        {
+          "Place": "12",
+          "Name": "Liz Graf-Brennan",
+          "TeamName": "TK1",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "15:27.2",
+          "Difference": "+6:20.8",
+          "PercentBack": "+69.69%",
+          "PercentWinning": "58.93%",
+          "PercentAverage": "-29.54%",
+          "PercentMedian": "-32.49%"
+        },
+        {
+          "Place": "-",
+          "Name": "Philip Murphy",
+          "TeamName": "white TK1",
+          "Distance": "K1",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "DNS",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "-",
+          "PercentAverage": "-",
+          "PercentMedian": "-"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "K1",
+        "Category": "Open"
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "Andy Kim",
+          "TeamName": "V10",
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Male",
+          "Time": "10:21.5",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "18.16%",
+          "PercentMedian": "20.07%"
+        },
+        {
+          "Place": "2",
+          "Name": "Lenna",
+          "TeamName": "Blue own boat",
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Female",
+          "Time": "11:57.4",
+          "Difference": "+1:35.9",
+          "PercentBack": "+15.43%",
+          "PercentWinning": "86.63%",
+          "PercentAverage": "5.53%",
+          "PercentMedian": "7.74%"
+        },
+        {
+          "Place": "3",
+          "Name": "Melat Peterson",
+          "TeamName": null,
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Female",
+          "Time": "13:57.7",
+          "Difference": "+3:36.2",
+          "PercentBack": "+34.79%",
+          "PercentWinning": "74.19%",
+          "PercentAverage": "-10.31%",
+          "PercentMedian": "-7.74%"
+        },
+        {
+          "Place": "4",
+          "Name": "Eric Martin",
+          "TeamName": "V8",
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Male",
+          "Time": "14:20.9",
+          "Difference": "+3:59.4",
+          "PercentBack": "+38.52%",
+          "PercentWinning": "72.19%",
+          "PercentAverage": "-13.37%",
+          "PercentMedian": "-10.72%"
+        },
+        {
+          "Place": "-",
+          "Name": "Greg Johnson",
+          "TeamName": "V7",
+          "Distance": "K1",
+          "Category": "Open",
+          "Gender": "Male",
+          "Time": "DNF",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "-",
+          "PercentAverage": "-",
+          "PercentMedian": "-"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "K2",
+        "Category": "Master 40+"
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "K2 Paul Elrif & Mike Liddell",
+          "TeamName": "green + white K2 surfski",
+          "Distance": "K2",
+          "Category": "Master 40+",
+          "Gender": "Male",
+          "Time": "8:18.2",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "8.47%",
+          "PercentMedian": "8.47%"
+        },
+        {
+          "Place": "2",
+          "Name": "K2 Becky Bronstein & Breona Gutschmidt",
+          "TeamName": "Zastera K2",
+          "Distance": "K2",
+          "Category": "Master 40+",
+          "Gender": "Female",
+          "Time": "9:50.4",
+          "Difference": "+1:32.2",
+          "PercentBack": "+18.51%",
+          "PercentWinning": "84.38%",
+          "PercentAverage": "-8.47%",
+          "PercentMedian": "-8.47%"
+        }
+      ]
+    },
+    {
+      "Grouping": {
+        "Distance": "K2",
+        "Category": "Open"
+      },
+      "Racers": [
+        {
+          "Place": "1",
+          "Name": "K2 Cooper Beitlers & Girts Beitlers",
+          "TeamName": "Nelo Cinco K2",
+          "Distance": "K2",
+          "Category": "Open",
+          "Gender": "Male",
+          "Time": "6:45.0",
+          "Difference": "-",
+          "PercentBack": "-",
+          "PercentWinning": "100%",
+          "PercentAverage": "39.85%",
+          "PercentMedian": "39.85%"
+        },
+        {
+          "Place": "2",
+          "Name": "K2 Dave Riley & Julie Riley",
+          "TeamName": "Clifford K2",
+          "Distance": "K2",
+          "Category": "Open",
+          "Gender": "Female/Male",
+          "Time": "15:41.6",
+          "Difference": "+8:56.6",
+          "PercentBack": "+132.49%",
+          "PercentWinning": "43.01%",
+          "PercentAverage": "-39.85%",
+          "PercentMedian": "-39.85%"
+        }
+      ]
+    }
+  ]
+}
