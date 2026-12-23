@@ -440,20 +440,6 @@ upcoming:
     type: webscorer
     organizer: bepc827
   organizer: --
-- name: Port Angeles Coastal Endurance Regatta
-  date: '2026-10-25'
-  clubs:
-  - pnw
-  distance: 12k/5k
-  url: https://www.soundrowers.org/port-angeles-coastal-endurance-regatta/
-  links:
-  - label: Series
-    url: https://www.soundrowers.org/race-schedule/
-  location: Port Angeles, WA
-  timing:
-  - 'Meeting: 9:15 AM'
-  - 'Start: 10 AM'
-  organizer: sound-rowers
 - name: Hobuck Coastal Surf Race
   date: '2026-10-03'
   clubs:
@@ -468,3 +454,247 @@ upcoming:
   - 'Start: ~12 PM'
   notes: Rough water / surf race on Makah Bay. Part of Hobuck Hoedown festival.
   organizer: salmon-bay-paddle
+- name: Ballard Elks New Year's Race
+  date: '2027-01-02'
+  clubs:
+  - pnw
+  url: https://goodpaddle.com/races/
+  links:
+  - label: Info
+    url: https://goodpaddle.com/races/
+  location: Ballard Elks Beach, 6411 Seaview Avenue NW, Seattle, WA
+  notes: Course distances not yet announced.
+  organizer: '--'
+- name: St. Paddle's Day Race
+  date: '2027-03-13'
+  clubs:
+  - pnw
+  url: https://www.salmonbaypaddle.com/
+  links:
+  - label: Info
+    url: https://www.salmonbaypaddle.com/
+  location: Alderbrook Resort, Union, WA
+  notes: Registration for 2027 not yet open. Contact the race directors for classes.
+  organizer: salmon-bay-paddle
+- name: Peter Marcus Bham Rough Water
+  date: '2027-03-06'
+  clubs:
+  - pnw
+  distance: 5/12 miles
+  url: https://soundrowers.org/?page_id=188
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Fairhaven Trailer Launch, Bellingham, WA
+  timing:
+  - 'Meeting: 9:00 AM'
+  - 'Start: 10 AM'
+  organizer: sound-rowers
+- name: Squaxin Island
+  date: '2027-04-03'
+  clubs:
+  - pnw
+  distance: 13/8 miles
+  url: https://soundrowers.org/?page_id=3665
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Boston Harbor Marina, Olympia, WA
+  timing:
+  - 'Start: 11 AM'
+  organizer: sound-rowers
+- name: Paddlers Cup
+  date: '2027-04-24'
+  clubs:
+  - pnw
+  distance: 2.5K/5K/10K
+  url: https://gigharborpaddlerscup.com
+  links:
+  - label: Info
+    url: https://gigharborpaddlerscup.com
+  location: Skansie Park, Gig Harbor, WA
+  notes: Two-day regatta, April 24 and 25, 2027.
+  organizer: '--'
+- name: Lake Whatcom Classic
+  date: '2027-05-01'
+  clubs:
+  - pnw
+  distance: Short 5.5 mi, long 12 mi
+  url: https://soundrowers.org/?page_id=195
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Bloedel Donovan Park, Bellingham, WA
+  timing:
+  - 'Meeting: 8:45 AM'
+  - 'Start: 10 AM'
+  organizer: sound-rowers
+- name: Commencement Bay
+  date: '2027-05-22'
+  clubs:
+  - pnw
+  distance: 6 mi
+  url: https://soundrowers.org/?page_id=206
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Ruston Way, Lobster Shop park pier, Tacoma, WA
+  timing:
+  - 'Meeting: 9:15 AM'
+  - 'Start: 10 AM'
+  organizer: sound-rowers
+- name: Seventy48
+  date: '2027-05-28'
+  clubs: []
+  distance: 70 mi
+  url: https://seventy48.com
+  links:
+  - label: Info
+    url: https://seventy48.com
+  location: Tacoma to Port Townsend, WA
+  timing:
+  - 'Start: 7 PM'
+  organizer: '--'
+- name: Guano Rocks
+  date: '2027-06-05'
+  clubs:
+  - pnw
+  distance: Guano Rocks 5.5 mi, Little Turtle 3.2 mi
+  url: https://soundrowers.org/?page_id=283
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Wenatchee, WA
+  timing:
+  - 'Meeting: 9:15 AM'
+  organizer: sound-rowers
+- name: Nch'i-Wanna Challenge
+  date: '2027-06-20'
+  clubs:
+  - pnw
+  url: https://goodpaddle.com/races/
+  links:
+  - label: Info
+    url: https://goodpaddle.com/races/
+  location: Columbia River Gorge, Stevenson, WA
+  notes: Launch, start time and registration not yet announced.
+  organizer: '--'
+- name: Rat Island Regatta
+  date: '2027-06-26'
+  clubs:
+  - pnw
+  distance: Short 2.5 nmi, long 6.8 nmi
+  url: https://soundrowers.org/?page_id=215
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Fort Worden, Port Townsend, WA
+  timing:
+  - 'Meeting: 9:15 AM'
+  - 'Start: 10 AM'
+  organizer: sound-rowers
+- name: da Grind
+  date: '2027-07-31'
+  clubs:
+  - pnw
+  url: https://goodpaddle.com/races/
+  links:
+  - label: Info
+    url: https://goodpaddle.com/races/
+  location: Seattle, WA
+  notes: Venue, course distances and start time not yet announced.
+  organizer: '--'
+- name: Elk River Challenge
+  date: '2027-07-31'
+  clubs:
+  - pnw
+  distance: Short 3 mi, long 7 mi
+  url: https://soundrowers.org/?page_id=253
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Brady's Oysters, Elk River estuary, Aberdeen, WA
+  timing:
+  - 'Start: 12 PM'
+  organizer: sound-rowers
+- name: Round Shaw Row
+  date: '2027-08-07'
+  clubs:
+  - pnw
+  distance: 14 mi
+  url: https://soundrowers.org/?page_id=261
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Indian Cove, Shaw Island, WA
+  timing:
+  - 'Start: 10 AM'
+  organizer: sound-rowers
+- name: Bainbridge Island Marathon
+  date: '2027-09-11'
+  clubs:
+  - pnw
+  distance: Half 12 mi, marathon 26.2 mi
+  url: https://soundrowers.org/?page_id=270
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Fay Bainbridge Park, Bainbridge Island, WA
+  timing:
+  - 'Half marathon: 11 AM'
+  - 'Marathon: 10 AM (optional 9 AM start)'
+  organizer: sound-rowers
+- name: Narrows Challenge
+  date: '2027-09-18'
+  clubs:
+  - pnw
+  url: https://goodpaddle.com/races/
+  links:
+  - label: Info
+    url: https://goodpaddle.com/races/
+  location: Entrance to Gig Harbor, Gig Harbor, WA
+  notes: Course distances not yet announced.
+  organizer: '--'
+- name: Lake Samish Salmon Row
+  date: '2027-09-25'
+  clubs:
+  - pnw
+  distance: 6 mi
+  url: https://soundrowers.org/?page_id=278
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Lutherwood Camp, Lake Samish, Bellingham, WA
+  timing:
+  - 'Meeting: 9:15 AM'
+  - 'Start: 10 AM'
+  organizer: sound-rowers
+- name: Mercer Island Sausage Pull
+  date: '2027-10-09'
+  clubs:
+  - pnw
+  distance: Short 6.5 mi, long 14.3 mi
+  url: https://soundrowers.org/?page_id=286
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Mount Baker Park Beach, Lake Washington, Seattle, WA
+  timing:
+  - 'Meeting: 8:30 AM'
+  - 'Long course: 9 AM early start or 9:30 AM'
+  - 'Short course: 10:30 AM'
+  organizer: sound-rowers
+- name: Port Angeles Coastal Endurance Regatta
+  date: '2027-10-24'
+  clubs:
+  - pnw
+  distance: Short 5 km, long 12 km
+  url: https://www.soundrowers.org/port-angeles-coastal-endurance-regatta/
+  links:
+  - label: Series
+    url: https://www.soundrowers.org/race-schedule/
+  location: Hollywood Beach, Port Angeles, WA
+  timing:
+  - 'Meeting: 9:15 AM'
+  - 'Start: 10 AM'
+  organizer: sound-rowers
