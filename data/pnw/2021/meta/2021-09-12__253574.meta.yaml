@@ -1,0 +1,21 @@
+race_id: 2021-09-12__253574
+name: 2021 Rose City SUP Classic
+date: '2021-09-12'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  2 Mile Course:
+    distance_mi: 2.0
+    starters: 7
+    is_primary: false
+  4 5 Mile Course:
+    distance_mi: 4.5
+    starters: 18
+    is_primary: false
+  6 Mile Course:
+    distance_mi: 6.0
+    starters: 28
+    is_primary: true
+corrections: []
+notes: ''

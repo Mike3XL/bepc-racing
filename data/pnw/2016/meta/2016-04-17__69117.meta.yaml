@@ -1,0 +1,21 @@
+race_id: 2016-04-17__69117
+name: 2016 Willamette SUP Cup
+date: '2016-04-17'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  2 Mile:
+    distance_mi: 2.0
+    starters: 20
+    is_primary: false
+  4 Mile:
+    distance_mi: 4.0
+    starters: 26
+    is_primary: false
+  6 Mile:
+    distance_mi: 6.0
+    starters: 23
+    is_primary: true
+corrections: []
+notes: ''

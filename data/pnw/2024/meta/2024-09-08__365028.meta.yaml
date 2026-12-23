@@ -1,0 +1,17 @@
+race_id: 2024-09-08__365028
+name: 2024 Rose City SUP Classic
+date: '2024-09-08'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  4 5 Mile Course:
+    distance_mi: 4.5
+    starters: 25
+    is_primary: false
+  6 Mile Course:
+    distance_mi: 6.0
+    starters: 25
+    is_primary: true
+corrections: []
+notes: ''

@@ -1,0 +1,21 @@
+race_id: 2026-10-04__450736
+name: 2026 Rose City SUP Classic
+date: '2026-10-04'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  4 5 Mile:
+    distance_mi: 4.5
+    starters: 21
+    is_primary: false
+  6 Mile:
+    distance_mi: 6.0
+    starters: 23
+    is_primary: true
+  Toe Isle 2 Mile:
+    distance_mi: 2.0
+    starters: 8
+    is_primary: false
+corrections: []
+notes: ''

@@ -1,0 +1,35 @@
+{
+  "raceInfo": {
+    "raceId": 23675,
+    "distance": "Unlimited",
+    "name": "2014 Rose City SUP Classic \u2014 Unlimited",
+    "displayURL": "https://www.webscorer.com/race?raceid=23675",
+    "date": "Jun 8, 2014",
+    "sport": "Paddling - SUP",
+    "startTime": "Sunday, June 8, 2014 10:11 AM (GMT-7)",
+    "country": "United States",
+    "city": "Portland",
+    "pointsWeight": 0.011765
+  },
+  "racerResults": [
+    {
+      "originalPlace": 1,
+      "canonicalName": "Michael Valenzula",
+      "craftCategory": "Men 18-49",
+      "gender": "Male",
+      "handicap": 1.0,
+      "timeSeconds": 3878.8,
+      "timeVersusPar": 0.0,
+      "adjustedTimeSeconds": 3878.8,
+      "adjustedTimeVersusPar": 0.0,
+      "adjustedPlace": 0,
+      "handicapPost": 1.0,
+      "numRaces": 0,
+      "handicapSequence": null,
+      "handicapPointsSequence": null,
+      "handicapStdDev": 0.0,
+      "absoluteImprovement": 0.0,
+      "parRacer": false
+    }
+  ]
+}

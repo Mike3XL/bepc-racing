@@ -1,0 +1,73 @@
+{
+  "raceInfo": {
+    "raceId": 72093,
+    "distance": ".25 Mile",
+    "name": "2016 Rose City SUP Classic \u2014 .25 Mile",
+    "displayURL": "https://www.webscorer.com/race?raceid=72093",
+    "date": "Jun 12, 2016",
+    "sport": "Paddling - SUP",
+    "startTime": "Sunday, June 12, 2016 10:00 AM (GMT-7)",
+    "country": "United States",
+    "city": "Portland",
+    "pointsWeight": 0.030928
+  },
+  "racerResults": [
+    {
+      "originalPlace": 1,
+      "canonicalName": "Bodie VonAllman",
+      "craftCategory": "GROMS",
+      "gender": "Male",
+      "handicap": 1.0,
+      "timeSeconds": 104.854,
+      "timeVersusPar": 0.0,
+      "adjustedTimeSeconds": 104.854,
+      "adjustedTimeVersusPar": 0.0,
+      "adjustedPlace": 0,
+      "handicapPost": 1.0,
+      "numRaces": 0,
+      "handicapSequence": null,
+      "handicapPointsSequence": null,
+      "handicapStdDev": 0.0,
+      "absoluteImprovement": 0.0,
+      "parRacer": false
+    },
+    {
+      "originalPlace": 2,
+      "canonicalName": "Parker VonAllman",
+      "craftCategory": "GROMS",
+      "gender": "Female",
+      "handicap": 1.0,
+      "timeSeconds": 150.685,
+      "timeVersusPar": 0.0,
+      "adjustedTimeSeconds": 150.685,
+      "adjustedTimeVersusPar": 0.0,
+      "adjustedPlace": 0,
+      "handicapPost": 1.0,
+      "numRaces": 0,
+      "handicapSequence": null,
+      "handicapPointsSequence": null,
+      "handicapStdDev": 0.0,
+      "absoluteImprovement": 0.0,
+      "parRacer": false
+    },
+    {
+      "originalPlace": 3,
+      "canonicalName": "Kali Buchanan",
+      "craftCategory": "GROMS",
+      "gender": "Female",
+      "handicap": 1.0,
+      "timeSeconds": 181.02,
+      "timeVersusPar": 0.0,
+      "adjustedTimeSeconds": 181.02,
+      "adjustedTimeVersusPar": 0.0,
+      "adjustedPlace": 0,
+      "handicapPost": 1.0,
+      "numRaces": 0,
+      "handicapSequence": null,
+      "handicapPointsSequence": null,
+      "handicapStdDev": 0.0,
+      "absoluteImprovement": 0.0,
+      "parRacer": false
+    }
+  ]
+}

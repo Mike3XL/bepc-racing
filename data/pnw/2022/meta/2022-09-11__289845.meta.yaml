@@ -1,0 +1,21 @@
+race_id: 2022-09-11__289845
+name: 2022 Rose City SUP Classic
+date: '2022-09-11'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  2 Mile Course:
+    distance_mi: 2.0
+    starters: 6
+    is_primary: false
+  4 5 Mile Course:
+    distance_mi: 4.5
+    starters: 25
+    is_primary: false
+  6 Mile Course:
+    distance_mi: 6.0
+    starters: 26
+    is_primary: true
+corrections: []
+notes: ''

@@ -7,7 +7,7 @@ tags: []
 courses:
   Short Course:
     distance_mi: 4.0
-    starters: 46
+    starters: 47
     is_primary: true
   Women's/All-Gender Long Course:
     distance_mi: 12.0
@@ -26,6 +26,7 @@ corrections:
       no automated re-fetch step. Recorded here for auditability only —
       no `apply_corrections` action needed.
 notes: >
+  REVISED 2026-10-09: Seattle Outrigger republished the PDF (…-jycp.pdf, modified 2026-09-02). Short Course changes: Brian Kummer (was DNS) is now 3rd at 0:36:54; Shad Rich moved from 3rd to 18th at 0:43:15; My Shortie BOO category corrected All-Gender -> Women; 47 finishers. Long Course pages unchanged.
   2026 results moved off Jericho (jerichooutrigger.com/races2026/dagrind.html
   404s) onto Seattle Outrigger Canoe Club's own site:
   https://www.seattleoutrigger.com/dagrind — results published as an

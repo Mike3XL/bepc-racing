@@ -1,0 +1,21 @@
+race_id: 2013-06-09__9639
+name: Rose City SUP Classic June 8
+date: '2013-06-09'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  JRS 2 mile 13 and under:
+    distance_mi: 2.0
+    starters: 4
+    is_primary: false
+  Open 6 mile Course:
+    distance_mi: 6.0
+    starters: 39
+    is_primary: true
+  Rec 4 3 mile Course:
+    distance_mi: 3.0
+    starters: 24
+    is_primary: false
+corrections: []
+notes: ''

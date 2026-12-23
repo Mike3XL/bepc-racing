@@ -1,0 +1,21 @@
+race_id: 2015-04-26__41293
+name: 2015 Willamette SUP Cup
+date: '2015-04-26'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  2 3 Mile Rec Race:
+    distance_mi: 2.3
+    starters: 17
+    is_primary: false
+  4 5 mile Rec Race:
+    distance_mi: 4.5
+    starters: 29
+    is_primary: false
+  6 7 mile Open Race:
+    distance_mi: 6.7
+    starters: 31
+    is_primary: true
+corrections: []
+notes: ''

@@ -49,7 +49,7 @@
     },
     {
       "originalPlace": 3,
-      "canonicalName": "Shad Rich",
+      "canonicalName": "Brian Kummer",
       "craftCategory": "Surfski",
       "gender": "Male",
       "handicap": 1.0,
@@ -203,7 +203,7 @@
       "originalPlace": 11,
       "canonicalName": "My Shortie BOO - Bend Oregon Outrigger Canoe Club",
       "craftCategory": "OC-6",
-      "gender": "Mixed",
+      "gender": "Female",
       "handicap": 1.0,
       "timeSeconds": 2403,
       "timeVersusPar": 0.0,
@@ -334,6 +334,25 @@
     },
     {
       "originalPlace": 18,
+      "canonicalName": "Shad Rich",
+      "craftCategory": "Surfski",
+      "gender": "Male",
+      "handicap": 1.0,
+      "timeSeconds": 2595,
+      "timeVersusPar": 0.0,
+      "adjustedTimeSeconds": 2595,
+      "adjustedTimeVersusPar": 0.0,
+      "adjustedPlace": 0,
+      "handicapPost": 1.0,
+      "numRaces": 0,
+      "handicapSequence": null,
+      "handicapPointsSequence": null,
+      "handicapStdDev": 0.0,
+      "absoluteImprovement": 0.0,
+      "parRacer": false
+    },
+    {
+      "originalPlace": 19,
       "canonicalName": "Ahmed Fakhry",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -352,7 +371,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 19,
+      "originalPlace": 20,
       "canonicalName": "Gig Harbor Blue - Gig Harbor Canoe and Kayak Racing Team",
       "craftCategory": "OC-6",
       "gender": "Mixed",
@@ -371,7 +390,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 20,
+      "originalPlace": 21,
       "canonicalName": "Allison Connell",
       "craftCategory": "Surfski",
       "gender": "Female",
@@ -390,7 +409,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 21,
+      "originalPlace": 22,
       "canonicalName": "Jim Hewitt",
       "craftCategory": "OC-1",
       "gender": "Male",
@@ -409,7 +428,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 22,
+      "originalPlace": 23,
       "canonicalName": "Gig Harbor Red - Gig Harbor Canoe and Kayak Racing Team",
       "craftCategory": "OC-6",
       "gender": "Mixed",
@@ -428,7 +447,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 23,
+      "originalPlace": 24,
       "canonicalName": "David Reid - Ballard Elks Paddle Club",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -447,7 +466,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 24,
+      "originalPlace": 25,
       "canonicalName": "Paul Hirsh - Gig Harbor Canoe and Kayak Racing Team",
       "craftCategory": "OC-1",
       "gender": "Male",
@@ -466,7 +485,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 25,
+      "originalPlace": 26,
       "canonicalName": "Keiki - Mixed - HWOPS",
       "craftCategory": "OC-6",
       "gender": "Mixed",
@@ -485,7 +504,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 26,
+      "originalPlace": 27,
       "canonicalName": "Cody Bean",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -504,7 +523,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 27,
+      "originalPlace": 28,
       "canonicalName": "Keiki - Kane - HWOPS",
       "craftCategory": "OC-6",
       "gender": "Male",
@@ -523,7 +542,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 28,
+      "originalPlace": 29,
       "canonicalName": "Alexander V Vaughan - Ballard Elks Paddle Club",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -542,7 +561,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 29,
+      "originalPlace": 30,
       "canonicalName": "Chris Grieve - Ballard Elks Paddle Club",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -561,7 +580,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 30,
+      "originalPlace": 31,
       "canonicalName": "Ted Sweeney - Ballard Elks Paddle Club",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -580,7 +599,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 31,
+      "originalPlace": 32,
       "canonicalName": "Clayton Early",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -599,7 +618,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 32,
+      "originalPlace": 33,
       "canonicalName": "Eric Nordstrom",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -618,7 +637,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 33,
+      "originalPlace": 34,
       "canonicalName": "Tim Everson",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -637,7 +656,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 34,
+      "originalPlace": 35,
       "canonicalName": "Kerri Seger - Ballard Elks Paddle Club",
       "craftCategory": "Kayak",
       "gender": "Female",
@@ -656,7 +675,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 35,
+      "originalPlace": 36,
       "canonicalName": "Ayman Zaki",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -675,7 +694,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 36,
+      "originalPlace": 37,
       "canonicalName": "Travis Harcyn - Ballard Elks Paddle Club",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -694,7 +713,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 37,
+      "originalPlace": 38,
       "canonicalName": "John Hansen - Ballard Elks Paddle Club",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -713,7 +732,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 38,
+      "originalPlace": 39,
       "canonicalName": "Maija Malinen",
       "craftCategory": "OC-1",
       "gender": "Female",
@@ -732,7 +751,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 39,
+      "originalPlace": 40,
       "canonicalName": "Lambert Wixson",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -751,7 +770,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 40,
+      "originalPlace": 41,
       "canonicalName": "Nick Gasca",
       "craftCategory": "SUP",
       "gender": "Male",
@@ -770,7 +789,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 41,
+      "originalPlace": 42,
       "canonicalName": "Ian Barlow - Paddlers of Anarchy",
       "craftCategory": "Surfski",
       "gender": "Male",
@@ -789,7 +808,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 42,
+      "originalPlace": 43,
       "canonicalName": "James Dean",
       "craftCategory": "Prone",
       "gender": "Male",
@@ -808,7 +827,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 43,
+      "originalPlace": 44,
       "canonicalName": "Amy Merten - Ballard Elks Paddle Club",
       "craftCategory": "SUP",
       "gender": "Female",
@@ -827,7 +846,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 44,
+      "originalPlace": 45,
       "canonicalName": "Lisi Cole",
       "craftCategory": "SUP",
       "gender": "Female",
@@ -846,7 +865,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 45,
+      "originalPlace": 46,
       "canonicalName": "Amber Randall",
       "craftCategory": "SUP",
       "gender": "Female",
@@ -865,7 +884,7 @@
       "parRacer": false
     },
     {
-      "originalPlace": 46,
+      "originalPlace": 47,
       "canonicalName": "Joanne Bromwell",
       "craftCategory": "SUP",
       "gender": "Female",

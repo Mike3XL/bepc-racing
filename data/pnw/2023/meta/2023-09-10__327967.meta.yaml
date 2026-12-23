@@ -1,0 +1,17 @@
+race_id: 2023-09-10__327967
+name: 2023 Rose City SUP Classic
+date: '2023-09-10'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  4 5 Mile Course:
+    distance_mi: 4.5
+    starters: 17
+    is_primary: false
+  6 Mile Course:
+    distance_mi: 6.0
+    starters: 33
+    is_primary: true
+corrections: []
+notes: ''

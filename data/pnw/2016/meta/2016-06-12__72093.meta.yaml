@@ -1,0 +1,25 @@
+race_id: 2016-06-12__72093
+name: 2016 Rose City SUP Classic
+date: '2016-06-12'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  25 Mile:
+    distance_mi: 25.0
+    starters: 3
+    is_primary: true
+  2 Mile:
+    distance_mi: 2.0
+    starters: 14
+    is_primary: false
+  4 3 Mile:
+    distance_mi: 4.3
+    starters: 35
+    is_primary: false
+  6 Mile:
+    distance_mi: 6.0
+    starters: 45
+    is_primary: false
+corrections: []
+notes: ''

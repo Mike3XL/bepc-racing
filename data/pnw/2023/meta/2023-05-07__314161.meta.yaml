@@ -1,0 +1,17 @@
+race_id: 2023-05-07__314161
+name: 2023 Willamette SUP Cup
+date: '2023-05-07'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  4 5 Mile Race:
+    distance_mi: 4.5
+    starters: 13
+    is_primary: false
+  6 7 Mile Race:
+    distance_mi: 6.7
+    starters: 17
+    is_primary: true
+corrections: []
+notes: ''

@@ -1,0 +1,21 @@
+race_id: 2019-09-01__193558
+name: 2019 Rose City SUP
+date: '2019-09-01'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  4 5 Mile Race:
+    distance_mi: 4.5
+    starters: 20
+    is_primary: false
+  6 Mile Race:
+    distance_mi: 6.0
+    starters: 31
+    is_primary: true
+  Two Mile Tour JRs Race:
+    distance_mi: 0.0
+    starters: 6
+    is_primary: false
+corrections: []
+notes: ''

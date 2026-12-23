@@ -1,0 +1,25 @@
+race_id: 2015-06-14__44905
+name: 2015 Rose City SUP Classic
+date: '2015-06-14'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  Grom Race FREE:
+    distance_mi: 0.0
+    starters: 9
+    is_primary: false
+  Novice 2 mile Course:
+    distance_mi: 2.0
+    starters: 16
+    is_primary: false
+  Open 6 mile Course:
+    distance_mi: 6.0
+    starters: 47
+    is_primary: true
+  Rec 4 5 mile Course:
+    distance_mi: 4.5
+    starters: 55
+    is_primary: false
+corrections: []
+notes: ''

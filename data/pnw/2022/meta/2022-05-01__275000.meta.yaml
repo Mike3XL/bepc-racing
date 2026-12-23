@@ -1,0 +1,17 @@
+race_id: 2022-05-01__275000
+name: 2022 Willamette SUP Cup
+date: '2022-05-01'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  4 5 Mile Race:
+    distance_mi: 4.5
+    starters: 16
+    is_primary: false
+  6 7 Mile Race:
+    distance_mi: 6.7
+    starters: 16
+    is_primary: true
+corrections: []
+notes: ''

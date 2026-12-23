@@ -1,0 +1,21 @@
+race_id: 2014-06-08__23675
+name: 2014 Rose City SUP Classic
+date: '2014-06-08'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  Open 6 mile Course:
+    distance_mi: 6.0
+    starters: 39
+    is_primary: true
+  Rec 4 mile Course:
+    distance_mi: 4.0
+    starters: 45
+    is_primary: false
+  Unlimited:
+    distance_mi: 0.0
+    starters: 1
+    is_primary: false
+corrections: []
+notes: ''

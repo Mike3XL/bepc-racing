@@ -1,0 +1,21 @@
+race_id: 2013-05-18__8984
+name: 2013 Willamette SUP Cup
+date: '2013-05-18'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  2 mile JR Course:
+    distance_mi: 2.0
+    starters: 2
+    is_primary: false
+  Open 6 7 mile Course:
+    distance_mi: 7.0
+    starters: 39
+    is_primary: true
+  Rec 4 3 mile Course:
+    distance_mi: 3.0
+    starters: 24
+    is_primary: false
+corrections: []
+notes: ''

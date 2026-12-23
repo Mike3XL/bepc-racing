@@ -1,0 +1,21 @@
+race_id: 2018-09-02__149447
+name: 2018_RoseCitySUP_all
+date: '2018-09-02'
+organizer: gorge-performance
+results_platform: webscorer
+tags: []
+courses:
+  '2':
+    distance_mi: 2.0
+    starters: 13
+    is_primary: false
+  4 5:
+    distance_mi: 4.5
+    starters: 26
+    is_primary: false
+  '6':
+    distance_mi: 6.0
+    starters: 30
+    is_primary: true
+corrections: []
+notes: ''
