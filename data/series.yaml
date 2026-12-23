@@ -81,6 +81,8 @@ organizers:
     name: Gorge Canoe Club
   gorge-challenge:
     name: Gorge Challenge
+  gorge-performance:
+    name: Gorge Performance
 
 
 # Results platforms — where race results are published (informational + filtering)

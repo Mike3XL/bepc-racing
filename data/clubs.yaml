@@ -30,6 +30,7 @@ clubs:
       - coast-outdoors
       - ocean-flight
       - jericho
+      - gorge-performance
     handicap:
       num_races_to_establish: 3
       update_faster: 0.30
@@ -112,10 +113,13 @@ clubs:
       include_organizers:
         - 90102                        # Salmon Bay Paddle (Alderbrook, Deception Pass, etc.)
         - 13754                        # Rob Casey (non-BEPC events: Deception Pass Challenge, Makah)
+        - GP-events                    # Gorge Performance, Portland OR (Rose City SUP Classic, Willamette SUP Cup)
       include_urls: []
       exclude_urls: []
       include_patterns:
         - PNWORCA
+        - "Rose City SUP"
+        - "Willamette SUP Cup"
         - "Peter Marcus"
         - "Gorge Downwind"
         - "Keats Chop"
