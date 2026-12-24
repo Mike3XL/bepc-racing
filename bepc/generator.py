@@ -47,6 +47,8 @@ _BOOTSTRAP_CSS = '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boot
 _DATATABLES_CSS = '<link rel="stylesheet" href="https://cdn.datatables.net/2.0.8/css/dataTables.bootstrap5.min.css">'
 _BOOTSTRAP_JS = '<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>'
 _JQUERY = '<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>'
+# GoatCounter page views (account paddlerace). Localhost requests are ignored by GoatCounter by default.
+_GOATCOUNTER = '<script data-goatcounter="https://paddlerace.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 _DATATABLES_JS = '<script src="https://cdn.datatables.net/2.0.8/js/dataTables.min.js"></script>'
 _DATATABLES_BS5_JS = '<script src="https://cdn.datatables.net/2.0.8/js/dataTables.bootstrap5.min.js"></script>'
 _CHARTJS = '<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>'
@@ -373,6 +375,7 @@ def _head(title: str, extra_css: str = "") -> str:
   /* Preserve explicit newlines (\n) in tooltip text */
   .tooltip-inner {{ white-space: pre-line; text-align: left; }}
 </style>
+{_GOATCOUNTER}
 </head>
 <body>
 {_SEASON_JS}"""
@@ -3301,6 +3304,7 @@ def generate_platform_home(data: dict) -> None:
   .hero p {{ font-size: 1.1rem; opacity: 0.85; }}
   #racer-results {{ max-height: 260px; overflow-y: auto; }}
 </style>
+{_GOATCOUNTER}
 </head>
 <body>
 {_nav("Home", data=data, depth=0)}
