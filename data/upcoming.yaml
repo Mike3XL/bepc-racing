@@ -82,6 +82,7 @@ upcoming:
   organizer: sound-rowers
 - name: Seventy48
   date: '2027-05-28'
+  end_date: '2027-05-30'
   clubs: []
   distance: 70 mi
   url: https://seventy48.com
@@ -125,6 +126,18 @@ upcoming:
     url: https://www.soundrowers.org/race-schedule/
   location: Fort Worden, Port Townsend, WA
   organizer: sound-rowers
+- name: Gorge Downwind Champs
+  date: '2027-07-13'
+  end_date: '2027-07-17'
+  clubs:
+  - pnw
+  url: https://www.gorgedownwindchamps.com/
+  links:
+  - label: Info
+    url: https://www.gorgedownwindchamps.com/
+  location: Columbia River Gorge, Stevenson, WA
+  notes: 'Race day TBD: the earliest of Thursday, Friday or Saturday with suitable conditions. Divisions for outriggers, SUPs and surfskis.'
+  organizer: --
 - name: da Grind
   date: '2027-07-31'
   clubs:

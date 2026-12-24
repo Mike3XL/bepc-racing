@@ -513,6 +513,11 @@ def scan_webscorer_organizer_results(org_slug: str, known_ids: set[int],
 
 
 
+def _last_day_str(r: dict) -> str:
+    """Last day of a race as YYYY-MM-DD: the later of 'date' and the optional 'end_date'."""
+    return max(str(r.get('date', '9999')), str(r.get('end_date') or ''))
+
+
 def _race_key(r: dict) -> tuple:
     # Prefer source_id for dedup if available
     if r.get('source_id'):
@@ -533,8 +538,8 @@ def sync_upcoming(upcoming_path: Path, dry_run: bool = False) -> None:
 
     # Remove past entries
     today_str = today.strftime('%Y-%m-%d')
-    pruned = [r for r in existing if r.get('date', '9999') <= today_str]
-    existing = [r for r in existing if r.get('date', '9999') > today_str]
+    pruned = [r for r in existing if _last_day_str(r) <= today_str]
+    existing = [r for r in existing if _last_day_str(r) > today_str]
 
     existing_keys = {_race_key(r) for r in existing}
 

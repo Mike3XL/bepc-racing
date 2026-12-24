@@ -16,6 +16,32 @@ from bepc.ui_text import (
 SITE_DIR = Path(__file__).parent.parent / "site"
 _LINK_ORDER = ['Info', 'Schedule', 'Register', 'Start List', 'Series']
 
+
+def race_days(race: dict) -> tuple:
+    """First and last day of a race: 'date' and the optional inclusive 'end_date'.
+
+    A single-day race has no end_date. An end_date before the start is a data error:
+    it is printed and the race is shown as one day.
+    """
+    from datetime import datetime as _dt
+    first = _dt.strptime(str(race["date"]), "%Y-%m-%d").date()
+    last = first
+    if race.get("end_date"):
+        last = _dt.strptime(str(race["end_date"]), "%Y-%m-%d").date()
+    if last < first:
+        print(f"WARNING {race.get('name', '?')}: end_date {last} is before date {first}; showing one day")
+        last = first
+    return first, last
+
+
+def race_date_label(first, last) -> str:
+    """Date text for race lists: 'Jul 02, 2027' for one day, 'Jul 13 to Jul 17, 2027' for several days."""
+    if first == last:
+        return first.strftime("%b %d, %Y")
+    if first.year == last.year:
+        return f"{first.strftime('%b %d')} to {last.strftime('%b %d, %Y')}"
+    return f"{first.strftime('%b %d, %Y')} to {last.strftime('%b %d, %Y')}"
+
 # CDN links
 _BOOTSTRAP_CSS = '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">'
 _DATATABLES_CSS = '<link rel="stylesheet" href="https://cdn.datatables.net/2.0.8/css/dataTables.bootstrap5.min.css">'
@@ -2910,10 +2936,10 @@ def generate_platform_home(data: dict) -> None:
         club_counts: Counter = Counter()
         for race in sorted(upcoming_data.get("upcoming", []), key=lambda x: x.get("date", "")):
             try:
-                race_date = datetime.strptime(race["date"], "%Y-%m-%d").date()
+                race_date, race_last = race_days(race)
             except Exception:
                 continue
-            if race_date < today:
+            if race_last < today:
                 continue
             # Support both 'club' (single) and 'clubs' (list)
             race_clubs = race.get("clubs", [race.get("club", "")] if race.get("club") else [])
@@ -2927,7 +2953,7 @@ def generate_platform_home(data: dict) -> None:
             ) if race_clubs else '<span class="badge bg-secondary text-white border" style="font-size:0.75em">Unaffiliated</span>'
             upcoming_races.append({
                 "name": race["name"],
-                "date": race_date.strftime("%b %d, %Y"),
+                "date": race_date_label(race_date, race_last),
                 "clubs_html": club_badges,
                 "club_keys": race_clubs,
                 "organizer": race.get("organizer", "") or race.get("results_source", {}).get("organizer", ""),
@@ -3624,15 +3650,15 @@ const MEDAL = {
             rows = ""
             for race in sorted(upcoming_data.get("upcoming", []), key=lambda x: x.get("date", "")):
                 try:
-                    race_date = _dt.strptime(str(race["date"]), "%Y-%m-%d").date()
+                    race_date, race_last = race_days(race)
                 except Exception:
                     continue
-                if race_date < today:
+                if race_last < today:
                     continue
                 race_clubs = race.get("clubs", [race.get("club", "")] if race.get("club") else [])
                 if club_id not in race_clubs:
                     continue  # skip races not explicitly for this club
-                date_str = race_date.strftime("%b %d, %Y")
+                date_str = race_date_label(race_date, race_last)
                 name = race.get("name", "")
                 url = race.get("url", "")
                 link = f'<a href="{url}" target="_blank">{name}</a>' if url else name
