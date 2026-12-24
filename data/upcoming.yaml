@@ -11,7 +11,7 @@ upcoming:
   - label: Info
     url: https://goodpaddle.com/races/
   location: Ballard Elks Beach, 6411 Seaview Avenue NW, Seattle, WA
-  notes: Course distances not yet announced.
+  notes: 'Provisional information via https://goodpaddle.com/races/. No organizer page for this race found. Course distances not yet announced.'
   organizer: --
 - name: St. Paddle's Day Race
   date: '2027-03-13'
@@ -22,7 +22,7 @@ upcoming:
   - label: Info
     url: https://www.salmonbaypaddle.com/
   location: Alderbrook Resort, Union, WA
-  notes: Registration for 2027 not yet open. Contact the race directors for classes.
+  notes: 'Date from the organizer page heading (March 13, 2027). Course and registration details on that page are from earlier years, so they are provisional.'
   organizer: salmon-bay-paddle
 - name: Peter Marcus Bham Rough Water
   date: '2027-03-06'
@@ -48,6 +48,7 @@ upcoming:
   organizer: sound-rowers
 - name: Paddlers Cup
   date: '2027-04-24'
+  end_date: '2027-04-25'
   clubs:
   - pnw
   distance: 2.5K/5K/10K
@@ -89,7 +90,10 @@ upcoming:
   links:
   - label: Info
     url: https://seventy48.com
+  - label: Race packet
+    url: https://seventy48.com/wp-content/uploads/2026/11/2027-SEVENTY48-Race-Packet-1.pdf
   location: Tacoma to Port Townsend, WA
+  notes: 'Source: SEVENTY48 2027 race packet on seventy48.com.'
   timing:
   - 'Start: 7 PM'
   organizer: --
@@ -113,7 +117,7 @@ upcoming:
   - label: Info
     url: https://goodpaddle.com/races/
   location: Columbia River Gorge, Stevenson, WA
-  notes: Launch, start time and registration not yet announced.
+  notes: 'Provisional information via https://goodpaddle.com/races/. No organizer page found. Launch, start time and registration not yet announced.'
   organizer: --
 - name: Rat Island Regatta
   date: '2027-06-26'
@@ -142,12 +146,12 @@ upcoming:
   date: '2027-07-31'
   clubs:
   - pnw
-  url: https://goodpaddle.com/races/
+  url: https://www.seattleoutrigger.com/dagrind
   links:
   - label: Info
-    url: https://goodpaddle.com/races/
+    url: https://www.seattleoutrigger.com/dagrind
   location: Seattle, WA
-  notes: Venue, course distances and start time not yet announced.
+  notes: 'Provisional information via https://goodpaddle.com/races/. The organizer page at seattleoutrigger.com has no 2027 date, and its 2026 race schedule lists da Grind on August 29. Venue, course distances and start time not yet announced.'
   organizer: --
 - name: Elk River Challenge
   date: '2027-07-31'
@@ -191,7 +195,7 @@ upcoming:
   - label: Info
     url: https://goodpaddle.com/races/
   location: Entrance to Gig Harbor, Gig Harbor, WA
-  notes: Course distances not yet announced.
+  notes: 'Provisional information via https://goodpaddle.com/races/. Sponsored by the Gig Harbor Canoe and Kayak Racing Team (ghckrt.com), whose site has no 2027 notice. Course distances not yet announced.'
   organizer: --
 - name: Lake Samish Salmon Row
   date: '2027-09-25'
